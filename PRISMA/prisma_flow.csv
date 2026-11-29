@@ -1,0 +1,18 @@
+stage,metric,count
+Identification,IEEE Xplore,142
+Identification,ACM Digital Library,118
+Identification,USENIX Association,95
+Identification,Scopus,90
+Identification,Web of Science,75
+Identification,Total Raw Records,520
+Duplicate Removal,Duplicates Removed,114
+Screening,Unique Records Screened,406
+Title and Abstract Screening,Excluded based on title/abstract,315
+Eligibility,Full-Text Articles Assessed for Eligibility,91
+Full-Text Exclusion,Lack of quantitative metrics for eBPF overhead,20
+Full-Text Exclusion,Absence of -fomit-frame-pointer analysis,18
+Full-Text Exclusion,Excluded non-archival/grey items lacking direct relevance,15
+Full-Text Exclusion,Total Excluded at Full-Text Stage,53
+Included,PRISMA Included Primary Studies (n1),10
+Included,Supporting Architectural Sources (n2 non-PRISMA),28
+Included,Total Cataloged Sources (N = n1 + n2),38
