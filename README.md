@@ -19,22 +19,23 @@ This repository provides a reproducible artifact package adhering to PRISMA 2020
 ##  Directory Structure
 
 ```text
-├── README.md               # Repository landing page and documentation
-├── PRISMA/                 # PRISMA protocol, eligibility criteria, and flowchart data
-│   ├── protocol.md         # Archival review protocol
-│   └── screening_log.csv   # Title/abstract and full-text screening records
-├── search-logs/            # Database queries and raw result counts
-│   ├── ieee_xplore.txt     # Search string and export log for IEEE Xplore
-│   ├── acm_dl.txt          # Search string and export log for ACM Digital Library
-│   ├── usenix.txt          # Search string and export log for USENIX proceedings
-│   ├── scopus.txt          # Search string and export log for Scopus
-│   └── wos.txt             # Search string and export log for Web of Science
-├── extraction/             # Data extraction and quality appraisal matrices
-│   ├── primary_studies.csv # Synthesized metadata for included studies (n = 38)
-│   └── quality_appraisal.csv# Risk of bias and methodological rigor assessments
-├── scripts/                # Analysis and automation utilities
-│   └── prisma_metrics.py   # Script for aggregating search screening totals
-└── LICENSE                 # Open-source licensing terms
+├── README.md                  # Repository landing page and documentation
+├── PRISMA/                    # PRISMA protocol and screening flow data
+│   ├── protocol.md            # Archival review protocol
+│   └── prisma_flow.csv        # PRISMA 2020 screening and inclusion counts
+├── search-logs/               # Database queries and raw result counts
+│   ├── ieee_xplore.txt        # Search string and export log for IEEE Xplore
+│   ├── acm_dl.txt             # Search string and export log for ACM Digital Library
+│   ├── usenix.txt             # Search string and export log for USENIX proceedings
+│   ├── scopus.txt             # Search string and export log for Scopus
+│   └── wos.txt                # Search string and export log for Web of Science
+├── extraction/                # Data extraction and quality appraisal matrices
+│   ├── primary_studies.csv    # Extracted metadata for primary studies (n1 = 10)
+│   ├── supporting_sources.csv # Metadata for supporting/contextual sources (n2 = 28)
+│   └── quality_appraisal.csv  # Risk of bias and methodological rigor assessments
+├── scripts/                   # Analysis and automation utilities
+│   └── prisma_metrics.py      # Script for aggregating search screening totals
+└── LICENSE                    # Open-source licensing terms
 
 ```
 
